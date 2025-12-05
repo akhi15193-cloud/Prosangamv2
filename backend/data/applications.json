@@ -1,0 +1,122 @@
+[
+  {
+    "id": "app-1",
+    "jobId": "job-3",
+    "candidateId": "cand-1",
+    "status": "Shortlisted",
+    "createdAt": 1759839480000
+  },
+  {
+    "id": "app-2",
+    "jobId": "job-3",
+    "candidateId": "cand-2",
+    "status": "Applied",
+    "createdAt": 1759839485000
+  },
+  {
+    "id": "app-3",
+    "jobId": "job-3",
+    "candidateId": "cand-3",
+    "status": "Rejected",
+    "createdAt": 1759839490000
+  },
+  {
+    "id": "app-4",
+    "jobId": "job-3",
+    "candidateId": "cand-demo-1",
+    "status": "Selected",
+    "createdAt": 1759839500000
+  },
+  {
+    "id": "app-5",
+    "jobId": "job-4",
+    "candidateId": "cand-3",
+    "status": "Applied",
+    "createdAt": 1759839510000
+  }
+  ,
+  {
+    "id": "app-6",
+    "jobId": "job-1",
+    "candidateId": "cand-1",
+    "status": "Applied",
+    "createdAt": 1759839520000
+  },
+  {
+    "id": "app-7",
+    "jobId": "job-1",
+    "candidateId": "cand-2",
+    "status": "Shortlisted",
+    "createdAt": 1759839530000
+  },
+  {
+    "id": "app-8",
+    "jobId": "job-1",
+    "candidateId": "cand-3",
+    "status": "Rejected",
+    "createdAt": 1759839540000
+  },
+  {
+    "id": "app-9",
+    "jobId": "job-1",
+    "candidateId": "cand-demo-1",
+    "status": "Selected",
+    "createdAt": 1759839550000
+  },
+  {
+    "id": "app-10",
+    "jobId": "job-2",
+    "candidateId": "cand-1",
+    "status": "Applied",
+    "createdAt": 1759839560000
+  },
+  {
+    "id": "app-11",
+    "jobId": "job-2",
+    "candidateId": "cand-2",
+    "status": "Applied",
+    "createdAt": 1759839570000
+  },
+  {
+    "id": "app-12",
+    "jobId": "job-2",
+    "candidateId": "cand-3",
+    "status": "Selected",
+    "createdAt": 1759839580000
+  },
+  {
+    "id": "app-13",
+    "jobId": "job-2",
+    "candidateId": "cand-demo-2",
+    "status": "Rejected",
+    "createdAt": 1759839590000
+  },
+  {
+    "id": "app-14",
+    "jobId": "job-4",
+    "candidateId": "cand-demo-1",
+    "status": "Shortlisted",
+    "createdAt": 1759839600000
+  },
+  {
+    "id": "app-15",
+    "jobId": "job-4",
+    "candidateId": "cand-demo-2",
+    "status": "Rejected",
+    "createdAt": 1759839610000
+  },
+  {
+    "id": "app-16",
+    "jobId": "job-4",
+    "candidateId": "cand-1",
+    "status": "Selected",
+    "createdAt": 1759839620000
+  },
+  {
+    "id": "app-17",
+    "jobId": "job-4",
+    "candidateId": "cand-2",
+    "status": "Selected",
+    "createdAt": 1759839630000
+  }
+]

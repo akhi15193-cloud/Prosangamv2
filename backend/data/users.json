@@ -1,0 +1,56 @@
+[
+  {
+    "email": "admin@prosangam.in",
+    "name": "Admin",
+    "role": "admin",
+    "password": "Admin@123"
+  },
+  {
+    "email": "admin@prosangam.com",
+    "name": "Admin",
+    "role": "admin",
+    "password": "Admin@123"
+  },
+  {
+    "email": "hr@company.com",
+    "name": "HR Manager",
+    "role": "recruiter",
+    "password": "Recruit@123"
+  },
+  {
+    "email": "recruiter@test.com",
+    "name": "Recruiter Demo",
+    "role": "recruiter",
+    "password": "Recruiter@123"
+  },
+  {
+    "email": "aarti@example.com",
+    "name": "Aarti Sharma",
+    "role": "candidate",
+    "password": "Pass@123"
+  },
+  {
+    "email": "rohit@example.com",
+    "name": "Rohit Verma",
+    "role": "candidate",
+    "password": "Pass@123"
+  },
+  {
+    "email": "neha@example.com",
+    "name": "Neha Iyer",
+    "role": "candidate",
+    "password": "Pass@123"
+  },
+  {
+    "email": "candidate@test.com",
+    "name": "Candidate Demo",
+    "role": "candidate",
+    "password": "Candidate@123"
+  },
+  {
+    "email": "arjun.mehta.demo@example.com",
+    "name": "Arjun Mehta",
+    "role": "candidate",
+    "password": "Demo@123"
+  }
+]

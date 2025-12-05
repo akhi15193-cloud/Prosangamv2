@@ -1,0 +1,205 @@
+[
+  {
+    "id": "cand-1",
+    "name": "Aarti Sharma",
+    "email": "aarti@example.com",
+    "headline": "Frontend Engineer • React | Tailwind",
+    "location": "Delhi NCR",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Tailwind",
+      "Vite"
+    ],
+    "yearsExperience": "4",
+    "education": "B.Tech, CSE",
+    "summary": "Built polished design systems, dashboards, and hiring platforms. Strong UX sense.",
+    "links": {
+      "portfolio": "https://aarti.dev",
+      "linkedin": "https://linkedin.com/in/aarti",
+      "github": "https://github.com/aarti"
+    },
+    "photoUrl": "",
+    "resumeUrl": "/uploads/resumes/Aarti_Sharma.pdf",
+    "projects": [
+      {
+        "id": "proj-1",
+        "title": "ProHire UI Kit",
+        "description": "A reusable component library for hiring platforms with accessibility baked-in.",
+        "tech": [
+          "React",
+          "UI",
+          "Accessibility"
+        ],
+        "liveUrl": "https://prohire-ui.dev",
+        "sourceUrl": "https://github.com/aarti/prohire-ui"
+      }
+    ]
+  },
+  {
+    "id": "cand-2",
+    "name": "Rohit Verma",
+    "email": "rohit@example.com",
+    "headline": "Backend Engineer • Node | PostgreSQL",
+    "location": "Bengaluru",
+    "skills": [
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "yearsExperience": "5",
+    "education": "B.E, IT",
+    "summary": "APIs at scale, queues, caching, and observability. Pragmatic and reliable.",
+    "links": {
+      "portfolio": "",
+      "linkedin": "https://linkedin.com/in/rohit",
+      "github": "https://github.com/rohit"
+    },
+    "projects": [
+      {
+        "id": "proj-2",
+        "title": "JobMatch API",
+        "description": "GraphQL + REST API for matching candidates to jobs using embeddings.",
+        "tech": [
+          "Node",
+          "GraphQL",
+          "PostgreSQL"
+        ],
+        "liveUrl": "",
+        "sourceUrl": "https://github.com/rohit/jobmatch"
+      }
+    ],
+    "resumeUrl": "/uploads/resumes/Rohit_Verma.pdf"
+  },
+  {
+    "id": "cand-3",
+    "name": "Neha Iyer",
+    "email": "neha@example.com",
+    "headline": "Full‑stack Engineer • React | Node",
+    "location": "Hyderabad",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "AWS",
+      "Next.js"
+    ],
+    "yearsExperience": "3",
+    "education": "MCA",
+    "summary": "End‑to‑end features, CI/CD, and cloud deployment. Strong collaborator.",
+    "links": {
+      "portfolio": "https://neha.dev",
+      "linkedin": "https://linkedin.com/in/neha",
+      "github": "https://github.com/neha"
+    },
+    "projects": [
+      {
+        "id": "proj-3",
+        "title": "Candidate Portal",
+        "description": "Self‑serve profile, projects, resume parsing, and recruiter handoff.",
+        "tech": [
+          "Next.js",
+          "Node",
+          "AWS"
+        ],
+        "liveUrl": "",
+        "sourceUrl": ""
+      }
+    ],
+    "resumeUrl": "/uploads/resumes/Neha_Iyer.pdf"
+  },
+  {
+    "id": "cand-demo-1",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta.demo@example.com",
+    "headline": "Full-Stack Developer • React, Node, Postgres, AWS",
+    "location": "Bengaluru, India",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "MongoDB",
+      "AWS (S3, EC2, CloudFront)",
+      "Docker",
+      "CI/CD (GitHub Actions)",
+      "System Design",
+      "Tailwind CSS"
+    ],
+    "yearsExperience": "6",
+    "education": "B.Tech (CSE), NIT Trichy",
+    "summary": "Built end‑to‑end hiring/learning platforms (50k+ MAU). Strong at component architecture, API design, performance, and accessibility. Led 3 engineers; improved TTI by 42% and reduced infra cost by 28%.",
+    "links": {
+      "github": "https://github.com/demo-arjun",
+      "linkedin": "https://www.linkedin.com/in/demo-arjun",
+      "website": "https://arjun.dev"
+    },
+    "projects": [
+      {
+        "id": "proj-am-1",
+        "title": "TalentBharat 2.0 — Job Portal",
+        "description": "Scalable job portal with candidate portfolios, recruiter dashboards, resume parser, and embeddings search.",
+        "tech": [
+          "React",
+          "Vite",
+          "Node",
+          "Express",
+          "PostgreSQL",
+          "Prisma",
+          "Redis",
+          "Docker"
+        ],
+        "liveUrl": "https://demo.talentbharat.in",
+        "sourceUrl": "https://github.com/demo-arjun/talentbharat"
+      },
+      {
+        "id": "proj-am-2",
+        "title": "ProSangam Analytics",
+        "description": "Self‑serve analytics for recruiters: funnel, conversion, cohort, and salary heatmaps with CSV export.",
+        "tech": [
+          "React",
+          "Chart.js",
+          "Node",
+          "ClickHouse"
+        ],
+        "liveUrl": "",
+        "sourceUrl": "https://github.com/demo-arjun/prosangam-analytics"
+      },
+      {
+        "id": "proj-am-3",
+        "title": "Resume Uploader + Parser",
+        "description": "Microservice to accept PDFs to S3, extract text with Tesseract, and auto‑tag skills.",
+        "tech": [
+          "Node",
+          "Fastify",
+          "S3",
+          "Tesseract",
+          "OpenSearch"
+        ],
+        "liveUrl": "",
+        "sourceUrl": "https://github.com/demo-arjun/resume-parser"
+      }
+    ],
+    "photoUrl": "",
+    "resumeUrl": "/uploads/resumes/Arjun_Mehta_Demo.pdf"
+  }
+  ,
+  {
+    "id": "cand-demo-2",
+    "name": "Candidate Demo",
+    "email": "candidate@test.com",
+    "headline": "",
+    "location": "",
+    "skills": [],
+    "yearsExperience": "",
+    "education": "",
+    "summary": "",
+    "links": {},
+    "projects": [],
+    "photoUrl": "",
+    "resumeUrl": ""
+  }
+]

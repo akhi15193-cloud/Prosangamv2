@@ -1,0 +1,109 @@
+[
+  {
+    "email": "mishi@gmail.com",
+    "searchLog": [
+      {
+        "id": "9ed72c67-27b7-4b83-8fb9-27f468751893",
+        "createdAt": 1763575314499
+      },
+      {
+        "id": "cedbbe8f-d195-4e68-9d00-4f5e04611f27",
+        "createdAt": 1763575314496
+      },
+      {
+        "id": "d53eda87-dc2c-453b-bb66-a6b2efda207f",
+        "createdAt": 1763575310428
+      },
+      {
+        "id": "c3697315-b4f1-4207-b62d-7c77135721eb",
+        "createdAt": 1763575310426
+      },
+      {
+        "id": "f61472ae-16d7-4f77-a95c-0b143c2eaac7",
+        "createdAt": 1763489401804
+      },
+      {
+        "id": "fc706816-5d58-4946-b0c0-85b9070331df",
+        "createdAt": 1763489401801
+      },
+      {
+        "id": "e3e2c5e3-93fa-40fa-b050-43fea9365816",
+        "createdAt": 1763489263620
+      },
+      {
+        "id": "e528b2ad-4ada-46c5-9e45-c1c007269b78",
+        "createdAt": 1763489263617
+      },
+      {
+        "id": "76f575f6-46dc-4943-b97c-b37fe775a071",
+        "createdAt": 1763485434545
+      },
+      {
+        "id": "1b0e3131-808a-4ef5-b1b8-80621b83b4d0",
+        "createdAt": 1763485434541
+      },
+      {
+        "id": "59bd9ea8-9447-48a5-8a68-92c94fb1975e",
+        "createdAt": 1763485425774
+      },
+      {
+        "id": "bf6fa99c-20f9-4cdd-8053-dddeb0d37fe4",
+        "createdAt": 1763485425770
+      }
+    ],
+    "name": "Mishika",
+    "company": "ABC tech",
+    "location": "Noida",
+    "phone": "1234455",
+    "summary": "ABc Tech",
+    "website": "abc.com",
+    "linkedin": "abnc jjww"
+  },
+  {
+    "id": "rec-1",
+    "name": "HR Team",
+    "email": "hr@company.com",
+    "savedSearches": [],
+    "shortlists": [],
+    "searchLog": [
+      {
+        "id": "4da2e7d8-c96f-40e3-b195-8dffd9a5f52f",
+        "createdAt": 1759668570332
+      },
+      {
+        "id": "3c827c90-751a-4653-87d3-57776158ce9d",
+        "createdAt": 1759668570326
+      },
+      {
+        "id": "6d1b415d-4686-4057-afff-60facff22546",
+        "createdAt": 1759668567928
+      },
+      {
+        "id": "e5d262ea-013a-4bf5-9dc8-cfce96ccc530",
+        "createdAt": 1759668567925
+      }
+    ],
+    "notes": [],
+    "company": "TechCorp",
+    "location": "Bengaluru",
+    "phone": "+91-9876543210",
+    "summary": "Leading tech services company hiring passionate developers and analysts.",
+    "website": "https://techcorp.example.com",
+    "linkedin": "https://www.linkedin.com/company/techcorp"
+  },
+  {
+    "id": "rec-demo",
+    "name": "Recruiter Demo",
+    "email": "recruiter@test.com",
+    "savedSearches": [],
+    "shortlists": [],
+    "searchLog": [],
+    "notes": [],
+    "company": "DemoCorp",
+    "location": "Bengaluru",
+    "phone": "+91-9876500000",
+    "summary": "Demo recruiter account for testing job postings and advertising.",
+    "website": "https://democorp.example.com",
+    "linkedin": "https://www.linkedin.com/company/democorp"
+  }
+]

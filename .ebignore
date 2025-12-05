@@ -1,0 +1,18 @@
+# Never upload local env or secrets
+**/.env
+.env
+.env.*
+**/.env.*
+# Node junk
+node_modules
+**/node_modules
+npm-debug.log*
+yarn-error.log*
+# Vite/React local build cache
+**/.vite
+**/.cache
+# Git, editor, OS files
+.git
+.gitignore
+.DS_Store
+**/.DS_Store

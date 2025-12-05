@@ -1,0 +1,18 @@
+[
+  {
+    "id": "demo1",
+    "candidateId": "CAND_DEMO_1",
+    "recruiterEmail": "mishi@gmail.com",
+    "fromRole": "recruiter",
+    "text": "Hi, thanks for applying to our demo role on ProSangam!",
+    "createdAt": "2025-01-01T10:00:00.000Z"
+  },
+  {
+    "id": "demo2",
+    "candidateId": "CAND_DEMO_1",
+    "recruiterEmail": "mishi@gmail.com",
+    "fromRole": "candidate",
+    "text": "Thank you! Looking forward to hearing more.",
+    "createdAt": "2025-01-01T10:05:00.000Z"
+  }
+]

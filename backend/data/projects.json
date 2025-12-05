@@ -1,0 +1,183 @@
+[
+  {
+    "id": "proj-am-1",
+    "candidateId": "cand-demo-1",
+    "title": "TalentBharat 2.0 — Job Portal",
+    "description": "Scalable job portal with candidate portfolios, recruiter dashboards, resume parser, and embeddings search.",
+    "tech": [
+      "React",
+      "Vite",
+      "Node",
+      "Express",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "Docker"
+    ],
+    "liveUrl": "https://demo.talentbharat.in",
+    "sourceUrl": "https://github.com/demo-arjun/talentbharat",
+    "createdAt": 1728000000000,
+    "updatedAt": 1728000000000,
+    "category": "tech",
+    "role": "Full‑Stack Developer (Lead)",
+    "duration": "Jan 2023 – Feb 2024 (14 months)",
+    "teamSize": 4,
+    "stakeholders": [
+      "Recruitment Ops",
+      "Sales",
+      "Data"
+    ],
+    "responsibilities": [
+      "Led React + Node architecture; modularized UI components; established testing & CI",
+      "Designed Postgres schema & Prisma models; built job search and candidate portfolio flows",
+      "Implemented resume parser microservice and embeddings‑based candidate search",
+      "Set up Dockerized deployment and GitHub Actions CI/CD"
+    ],
+    "outcomes": [
+      "Time‑to‑candidate reduced by 38% (A/B test, n=6 recruiters)",
+      "TTI improved 42% (Lighthouse), infra cost down 28% (EC2 → ASG + caching)",
+      "Monthly active recruiters +31%; 50k+ MAU overall"
+    ],
+    "links": {
+      "caseStudy": "https://example.com/talentbharat/case-study"
+    }
+  },
+  {
+    "id": "proj-am-2",
+    "candidateId": "cand-demo-1",
+    "title": "ProSangam Analytics",
+    "description": "Self-serve analytics for recruiters: funnel, conversion, cohort, and salary heatmaps with CSV export.",
+    "tech": [
+      "React",
+      "Chart.js",
+      "Node",
+      "ClickHouse"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/demo-arjun/prosangam-analytics",
+    "createdAt": 1728000000000,
+    "updatedAt": 1728000000000,
+    "category": "tech",
+    "role": "Frontend Engineer",
+    "duration": "May 2024 – Sep 2024",
+    "teamSize": 3,
+    "stakeholders": [
+      "Recruitment Ops"
+    ],
+    "responsibilities": [
+      "Built funnel, conversion, cohort, and salary heatmap dashboards",
+      "Implemented CSV export and role‑based access",
+      "Optimized queries and lazy‑loaded charts to reduce TTFB"
+    ],
+    "outcomes": [
+      "Reporting time down from 3h to <10m",
+      "Cohort analysis revealed 17% drop‑off; informed JD revamp"
+    ],
+    "links": {
+      "demo": "https://example.com/prosangam/analytics-demo"
+    }
+  },
+  {
+    "id": "proj-am-3",
+    "candidateId": "cand-demo-1",
+    "title": "Resume Uploader + Parser",
+    "description": "Microservice to accept PDFs to S3, extract text with Tesseract, and auto-tag skills.",
+    "tech": [
+      "Node",
+      "Fastify",
+      "S3",
+      "Tesseract",
+      "OpenSearch"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/demo-arjun/resume-parser",
+    "createdAt": 1728000000000,
+    "updatedAt": 1728000000000,
+    "category": "tech",
+    "role": "Backend Engineer",
+    "duration": "Aug 2023 – Nov 2023",
+    "teamSize": 2,
+    "stakeholders": [
+      "Recruitment Ops"
+    ],
+    "responsibilities": [
+      "Designed file intake to S3, OCR with Tesseract, and text extraction pipeline",
+      "Implemented skill auto‑tagging and search integration",
+      "Added webhooks & retry logic for reliability"
+    ],
+    "outcomes": [
+      "90% parse success on sample set of 1,200 PDFs",
+      "Reduced manual tagging time by ~70%"
+    ],
+    "links": {
+      "repo": "https://github.com/demo-arjun/resume-parser"
+    }
+  },
+  {
+    "id": "proj-am-4",
+    "candidateId": "cand-demo-1",
+    "title": "Campus Placement Drive Operations",
+    "description": "Planned and executed multi-institute campus drives; coordinated 25 recruiters; built reporting dashboard and SOPs.",
+    "tech": [
+      "Excel",
+      "Canva"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "",
+    "category": "non-tech",
+    "createdAt": 1728000000000,
+    "updatedAt": 1728000000000,
+    "role": "Operations Lead (Non‑Tech)",
+    "duration": "Oct 2022 – Mar 2023",
+    "teamSize": 6,
+    "stakeholders": [
+      "University TPOs",
+      "Recruiters"
+    ],
+    "responsibilities": [
+      "Planned & executed multi‑institute campus drives; created SOPs",
+      "Coordinated 25 recruiters and 3 TPOs; scheduled interviews",
+      "Built reporting dashboard in Google Sheets"
+    ],
+    "outcomes": [
+      "600+ candidates processed across 4 drives",
+      "Logistics incidents reduced to zero after SOP rollout"
+    ],
+    "links": {
+      "report": "https://example.com/campus-ops/report"
+    }
+  },
+  {
+    "id": "proj-am-5",
+    "candidateId": "cand-demo-1",
+    "title": "Supply Chain Optimization (Non-Tech)",
+    "description": "Reduced inventory holding by 18% using ABC analysis and vendor SLAs across 3 states.",
+    "tech": [
+      "Ops",
+      "Supply Chain"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "",
+    "category": "non-tech",
+    "createdAt": 1728000000000,
+    "updatedAt": 1728000000000,
+    "role": "Operations Analyst (Non‑Tech)",
+    "duration": "Jan 2022 – Oct 2022",
+    "teamSize": 3,
+    "stakeholders": [
+      "Vendors",
+      "Finance"
+    ],
+    "responsibilities": [
+      "Ran ABC analysis; negotiated SLAs with vendors",
+      "Designed replenishment cadence; created dashboards"
+    ],
+    "outcomes": [
+      "Inventory holding reduced by 18% in 3 months",
+      "Stock‑outs down 22% QoQ"
+    ],
+    "links": {
+      "deck": "https://example.com/supply-chain/deck"
+    }
+  }
+]

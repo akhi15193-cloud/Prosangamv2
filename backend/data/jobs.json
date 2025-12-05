@@ -1,0 +1,140 @@
+[
+  {
+    "id": "d4cc79c4-d4ff-40d5-89ad-590f399d621e",
+    "title": "Untitled Role",
+    "company": "Unknown",
+    "location": "Remote",
+    "type": "full-time",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "tags": [],
+    "description": "",
+    "ownerEmail": "",
+    "skills": [],
+    "experience": "",
+    "domain": "",
+    "functionalArea": "",
+    "postedAt": "2025-11-19T17:38:57.971Z",
+    "approved": true,
+    "featured": false
+  },
+  {
+    "id": "358509e7-3965-4251-9dd7-e9dd5374e4e0",
+    "title": "Untitled Role",
+    "company": "Unknown",
+    "location": "Remote",
+    "type": "full-time",
+    "salaryMin": 0,
+    "salaryMax": 0,
+    "tags": [],
+    "description": "",
+    "ownerEmail": "",
+    "skills": [],
+    "experience": "",
+    "domain": "",
+    "functionalArea": "",
+    "postedAt": "2025-11-18T17:05:13.485Z",
+    "approved": true,
+    "featured": false
+  },
+  {
+    "id": "job-1",
+    "title": "Frontend Engineer (React)",
+    "company": "TechCorp",
+    "location": "Remote • India",
+    "type": "Full-time",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Tailwind"
+    ],
+    "description": "Own UI development for our hiring platform.",
+    "postedAt": "2025-10-04T13:13:42.579888",
+    "ownerEmail": "hr@company.com",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Tailwind"
+    ],
+    "experience": "1-3 years",
+    "domain": "Software Development",
+    "functionalArea": "Development",
+    "salaryMin": 30,
+    "salaryMax": 60
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Engineer (Node.js)",
+    "company": "TechCorp",
+    "location": "Bengaluru",
+    "type": "Full-time",
+    "tags": [
+      "Node.js",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "description": "Design and build resilient APIs and services.",
+    "postedAt": "2025-10-04T13:13:42.579910",
+    "ownerEmail": "hr@company.com",
+    "skills": [
+      "Node.js",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "experience": "3-5 years",
+    "domain": "Software Development",
+    "functionalArea": "Development",
+    "salaryMin": 40,
+    "salaryMax": 80
+  },
+  {
+    "id": "job-3",
+    "title": "Full-stack Developer",
+    "company": "TechCorp",
+    "location": "Gurgaon",
+    "type": "Full-time",
+    "tags": [
+      "Full Stack",
+      "React",
+      "Node.js"
+    ],
+    "description": "Build and maintain full-stack applications using React and Node.js.",
+    "postedAt": "2025-10-07",
+    "ownerEmail": "hr@company.com",
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "experience": "3-5 years",
+    "domain": "Software Development",
+    "functionalArea": "Development",
+    "salaryMin": 20,
+    "salaryMax": 60
+  },
+  {
+    "id": "job-4",
+    "title": "Data Analyst",
+    "company": "TechCorp",
+    "location": "Noida",
+    "type": "Full-time",
+    "tags": [
+      "Data",
+      "SQL",
+      "Python"
+    ],
+    "description": "Analyze data for business insights.",
+    "postedAt": "2025-10-07",
+    "ownerEmail": "hr@company.com",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau"
+    ],
+    "experience": "1-3 years",
+    "domain": "Data Science",
+    "functionalArea": "Analysis",
+    "salaryMin": 10,
+    "salaryMax": 40
+  }
+]
